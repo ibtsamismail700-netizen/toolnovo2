@@ -2452,6 +2452,106 @@ setTimeout(tnShowCookieBanner,700);
 var BLOG_CATS=["Money & Finance","Tech Guides","SEO","Security","Productivity","Web Basics","Online Tools"];
 var FIN_NOTE="General information only — not financial advice. Figures in this article are examples to explain how the maths works. Your own rates, fees and terms will differ, so confirm everything with your lender, insurer or a licensed adviser before you decide.";
 var BLOG_POSTS=[
+{slug:"top-10-free-logo-makers-for-small-business-2027",title:"Top 10 Free Logo Makers for Small Business in 2027",cat:"Productivity",date:"29 November 2026",kw:"Top 10 Free Logo Makers for Small Business in 2027",
+seo:"Top 10 Free Logo Makers for Small Business in 2027 | ToolNovo Blog",
+meta:"The 10 best free logo makers for small business in 2027: Canva, Looka, Hatchful, Adobe Express, Wix Logo Maker and more — compared, with free limits and the right pick for your brand.",
+excerpt:"Ten free logo makers for small business in 2027 — Canva, Looka, Hatchful, Adobe Express and more, compared in one table, with the free download limit of each stated up front.",
+tools:["favicon", "image", "hexrgb"],related:["top-10-free-video-editing-tools-for-beginners-2027", "top-10-free-time-tracking-tools-for-freelancers-2027"],fin:true,
+body:`<p>A logo is the first thing a customer notices about a small business. It sits on your website, your social profiles, your invoices and your packaging, and a good one makes a new business look established from day one. Hiring a designer usually costs hundreds of dollars — money a new business would rather spend on stock or advertising.</p>
+
+<p>In 2027 the free logo makers are good enough for most small businesses. The ten tools below all have a genuinely free option, and each suits a different need, from AI logos generated in a minute to template editors you can fine-tune yourself. One warning: several tools let you design for free and only charge for the high-resolution files.</p>
+
+<h2>The 10 Tools at a Glance</h2>
+
+<table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:15px">
+<tr><th style="border:1px solid #d1d5db;padding:10px 12px;background:#065f46;color:#ffffff;text-align:left">Tool</th><th style="border:1px solid #d1d5db;padding:10px 12px;background:#065f46;color:#ffffff;text-align:left">Best for</th><th style="border:1px solid #d1d5db;padding:10px 12px;background:#065f46;color:#ffffff;text-align:left">Free limit</th><th style="border:1px solid #d1d5db;padding:10px 12px;background:#065f46;color:#ffffff;text-align:left">Standout feature</th></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Canva Logo Maker</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">All-round logo design for beginners</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free plan; PNG download free, some elements are Pro</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Thousands of templates and brand tools</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600;background:#f0fdf4">Looka</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;background:#f0fdf4">AI-generated logos with a full brand kit</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;background:#f0fdf4">Free to design and preview; high-res files are paid</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;background:#f0fdf4">AI builds hundreds of logo ideas in minutes</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Hatchful by Shopify</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">A quick, free logo with no cost</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Completely free; PNG downloads included</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Built for small shops and social profiles</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600;background:#f0fdf4">Adobe Express</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;background:#f0fdf4">Polished logos on a free Adobe plan</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;background:#f0fdf4">Free plan; premium assets and fonts are paid</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;background:#f0fdf4">Professional templates with easy editing</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Wix Logo Maker</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">AI logos matched to your brand style</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free to design; full files and rights are paid</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">AI learns your taste from a short quiz</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600;background:#f0fdf4">Tailor Brands</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;background:#f0fdf4">AI logos plus a full brand kit</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;background:#f0fdf4">Free to design; downloads and brand kit are paid</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;background:#f0fdf4">Logo, business cards and social kits in one place</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">DesignEvo</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">A huge template library with free downloads</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free plan; low-res download free, high-res paid</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Over 10,000 templates across every industry</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600;background:#f0fdf4">Logo.com</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;background:#f0fdf4">Fast AI logos with free previews</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;background:#f0fdf4">Free to design and preview; high-res files are paid</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;background:#f0fdf4">Clean, modern logos in under a minute</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">LogoMakr</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Simple drag-and-drop logo design</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free low-res PNG download; high-res paid</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">No learning curve, edit straight in the browser</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600;background:#f0fdf4">Ucraft Logo Maker</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;background:#f0fdf4">Free vector logos with no watermark</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;background:#f0fdf4">Free; SVG and PNG downloads included</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;background:#f0fdf4">Vector files you can scale to any size</td></tr>
+</table>
+
+<h2>1. Canva Logo Maker</h2>
+
+<p>Canva is the safest starting point for most small businesses. Its logo maker offers thousands of templates sorted by industry, and the drag-and-drop editor makes it easy to change colours, fonts and icons without any design skill. The free plan lets you download your logo as a PNG, which is enough for a website and social media.</p>
+
+<h2>2. Looka</h2>
+
+<p>Looka uses AI to generate logo ideas: enter your business name and industry, pick a few styles and colours you like, and it produces hundreds of options in minutes. You can refine any design by changing the font, icon, layout and colour palette.</p>
+
+<h2>3. Hatchful by Shopify</h2>
+
+<p>Hatchful is Shopify's free logo maker, and it is the most generous free option on this list: there is no charge to design or download your logo. Answer a few questions about your business and visual style, and it generates logos you can customise and download as PNG files, including versions sized for social media profiles. The designs are simple and clean, which suits shops and service businesses.</p>
+
+<h2>4. Adobe Express</h2>
+
+<p>Adobe Express brings Adobe's design quality to a free plan. Its logo maker includes professional templates, a large free font library and simple editing tools that feel more refined than most free editors. You can download your logo for free, although premium templates, fonts and stock assets need a paid plan.</p>
+
+<h2>5. Wix Logo Maker</h2>
+
+<p>Wix Logo Maker starts with a short quiz about your business, your style and the logos you like, then its AI generates a set of custom designs. You can adjust every detail — the icon, the font, the spacing and the colours — and preview the logo on a business card, a website header and a shop sign.</p>
+
+<h2>6. Tailor Brands</h2>
+
+<p>Tailor Brands is more than a logo maker: it builds a whole brand around your logo, including business cards, social media templates, a brand book and even a website. The AI generates logo options from your business name and preferences, and the editor is simple to use. The catch is the price — downloading your logo and using the brand kit requires a paid plan.</p>
+
+<h2>7. DesignEvo</h2>
+
+<p>DesignEvo's strength is its library: more than 10,000 logo templates covering almost every industry, from cafes and gyms to law firms and tech startups. Pick a template close to what you want, then change the text, icon, colours and layout in the browser editor. The free plan includes a low-resolution download; the high-resolution and vector files are paid.</p>
+
+<h2>8. Logo.com</h2>
+
+<p>Logo.com is built for speed. Enter your business name and it generates a set of clean, modern logos in under a minute, with variations in layout, colour and font you can switch between instantly. The editor is light and fast, and you can preview your logo on a business card, a website and merchandise before choosing.</p>
+
+<h2>9. LogoMakr</h2>
+
+<p>LogoMakr is the simplest tool on this list. It opens straight into a drag-and-drop canvas with a library of icons, shapes and text — no sign-up, no quiz, no AI. You place an icon, add your business name, pick your colours and download. The free download is a low-resolution PNG, which is fine for a website or a social profile.</p>
+
+<h2>10. Ucraft Logo Maker</h2>
+
+<p>Ucraft's logo maker stands out for one reason: the downloads are genuinely free, including SVG vector files. A vector file can be scaled to the size of a billboard without going blurry, which is exactly what you need if your logo will ever appear on a sign, a vehicle or printed packaging. The editor is straightforward — pick an icon, add text, adjust the colours.</p>
+
+<h2>How to Choose the Right Logo Maker</h2>
+
+<p>You do not need all ten tools. If you want a logo today at zero cost, use Hatchful or Ucraft — both let you download usable files for free. If you want AI to generate ideas, try Looka, Wix Logo Maker or Logo.com and compare their results before spending anything. If you want full control and matching social graphics, Canva or Adobe Express are the better editors.</p>
+
+<p>Once you have your logo, finish the job properly. Turn it into a website icon with ToolNovo's free <a href="#/tool/favicon" data-tool-link="favicon">favicon generator</a>, and if the file is large, run it through the <a href="#/tool/image" data-tool-link="image">image compressor</a> so your website stays fast. The <a href="#/tool/hexrgb" data-tool-link="hexrgb">colour picker</a> helps you match your exact shades across your website and social profiles.</p>
+
+<h2>Common Mistakes With Free Logo Makers</h2>
+
+<p><strong>Designing a logo you cannot download for free.</strong> Several tools charge for the high-resolution download, so check the free limit before you fall in love with a design. If the file you need is paid, use Hatchful or Ucraft instead.</p>
+
+<p><strong>Using a low-resolution file everywhere.</strong> A low-resolution PNG looks fine on a phone but goes blurry on a printed sign or banner. For print you need a vector file (SVG) or a high-resolution PNG, so download the best file your plan allows.</p>
+
+<p><strong>Picking a trendy logo that dates quickly.</strong> Gradients, thin line icons and fashionable fonts look current today and tired in two years. A simple logo with one clear idea and two or three colours will outlast every trend.</p>
+
+<p><strong>Forgetting the transparent version.</strong> A logo with a white background looks wrong on a coloured header or a photo. Download the transparent PNG version if your tool offers one, so the logo sits cleanly on any background.</p>
+
+<p><strong>Skipping the small-size test.</strong> Your logo will appear tiny as a social media avatar and a browser favicon. Shrink it down first: if it is unreadable at 32 pixels, simplify it — fewer words, a bolder icon, more space.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Are free logo makers really free, or is there a catch?</h3>
+<p>Mostly, yes. Hatchful and Ucraft let you design and download for free. Looka, Wix Logo Maker and Tailor Brands are free to design but charge for the high-resolution files — the table at the top states the free limit of each tool.</p>
+
+<h3>Can I use a free logo for my business legally?</h3>
+<p>Usually, yes — with conditions. Free downloads from Hatchful, Canva and Ucraft can be used for your business, but some tools only grant full commercial rights with a paid plan. Check the terms before printing the logo on products or packaging.</p>
+
+<h3>What file format should my logo be?</h3>
+<p>Keep three versions: an SVG vector file for print and signs, a transparent PNG for your website and social media, and a small PNG or ICO file for your favicon. If your tool only offers PNG, download the largest size available.</p>
+
+<h3>Which free logo maker is best for a complete beginner?</h3>
+<p>Canva Logo Maker. Its templates do most of the design work, the editor is the easiest to learn, and the free plan covers a usable PNG download. For a free vector file as well, rebuild your favourite idea in Ucraft.</p>
+
+<h2>Key Takeaway</h2>
+
+<p>You do not need to pay for a logo to look professional in 2027. <strong>Use Hatchful or Ucraft for a genuinely free logo with usable files, Canva or Adobe Express for the easiest editing and templates, and Looka, Wix Logo Maker or Logo.com when you want AI to generate ideas.</strong> Pick one tool, make a simple logo in one sitting, test it small, and spend the money you saved on getting customers.</p>`},
 {slug:"top-10-free-video-editing-tools-for-beginners-2027",title:"Top 10 Free Video Editing Tools for Beginners in 2027",cat:"Productivity",date:"28 November 2026",kw:"Top 10 Free Video Editing Tools for Beginners in 2027",
 seo:"Top 10 Free Video Editing Tools for Beginners in 2027 | ToolNovo Blog",
 meta:"The 10 best free video editing tools for beginners in 2027: CapCut, DaVinci Resolve, Clipchamp, iMovie, Shotcut and more — compared, with free limits and the right pick for YouTube, TikTok and Reels.",
@@ -4683,7 +4783,7 @@ function featuredCard(id){var t=(typeof toolById==="function")?toolById(id):null
   var latest=document.createElement("section");latest.className="section home-extra";latest.id="homeLatest";latest.innerHTML="<h2>Latest from the Blog</h2><p class='sub'>Plain-English guides on money, security and the web — fresh reading, added regularly.</p><div class='blog-grid'>"+BLOG_POSTS.slice(0,6).map(function(p){return "<button type='button' class='blog-card' data-blog-open='"+p.slug+"'><span class='bmeta'><span class='tag'>"+blogEsc(p.cat)+"</span><span>"+blogEsc(p.date)+"</span><span>· "+blogReadTime(p.body)+" min read</span></span><h3>"+blogEsc(p.title)+"</h3><p>"+blogEsc(p.excerpt)+"</p><span style='font-weight:700;color:var(--brand);font-size:.9rem'>Read post →</span></button>";}).join("")+"</div><div class='btn-row' style='margin-top:14px'><a class='btn secondary' href='#/blog' data-blog-home>View all blog posts →</a></div>";
   if(toolsSec&&toolsSec.parentNode)toolsSec.parentNode.insertBefore(latest,toolsSec.nextSibling);homeExtras.push(latest);
   /* Hero trust points + stats */
-  var hero=document.querySelector(".hero");if(hero){var stats=hero.querySelector(".hero-stats");if(stats){stats.innerHTML="<span><b>124</b> free tools</span><span><b>38</b> blog guides</span><span><b>100%</b> free — no signup</span><span><b>Private</b> — runs in your browser</span>";}
+  var hero=document.querySelector(".hero");if(hero){var stats=hero.querySelector(".hero-stats");if(stats){stats.innerHTML="<span><b>124</b> free tools</span><span><b>"+BLOG_POSTS.length+"</b> blog guides</span><span><b>100%</b> free — no signup</span><span><b>Private</b> — runs in your browser</span>";}
   var trust=document.createElement("div");trust.className="hero-trust";trust.innerHTML="<span>✓ Free forever</span><span>✓ No signup required</span><span>✓ Nothing uploaded — tools run in your browser</span>";hero.appendChild(trust);}
 })();
 function hideHomeExtras(){homeExtras.forEach(function(s){s.classList.add("hidden");});}
