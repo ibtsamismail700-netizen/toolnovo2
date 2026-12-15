@@ -2452,6 +2452,374 @@ setTimeout(tnShowCookieBanner,700);
 var BLOG_CATS=["Money & Finance","Tech Guides","SEO","Security","Productivity","Web Basics","Online Tools"];
 var FIN_NOTE="General information only — not financial advice. Figures in this article are examples to explain how the maths works. Your own rates, fees and terms will differ, so confirm everything with your lender, insurer or a licensed adviser before you decide.";
 var BLOG_POSTS=[
+{slug:"top-10-free-expense-tracking-apps-for-small-business-2027",title:"Top 10 Free Expense Tracking Apps for Small Business in 2027",cat:"Finance",date:"15 December 2026",kw:"Top 10 Free Expense Tracking Apps for Small Business in 2027",
+seo:"Top 10 Free Expense Tracking Apps for Small Business in 2027 | ToolNovo Blog",
+meta:"The 10 best free expense tracking apps in 2027 for small business: Zoho Expense, Expensify, Wave, Everlance, Hurdlr and more — compared, with free plan limits and the right pick for your team.",
+excerpt:"Ten free expense tracking apps for small business in 2027 — Zoho Expense, Expensify, Wave, Everlance and more, compared in one table, with each free plan limit stated up front.",
+tools:["mortgage", "loan"],related:["top-10-free-payroll-software-for-small-business-2027", "top-10-free-pdf-tools-for-small-business-2027"],fin:true,
+body:`<p>Small business expenses rarely arrive in a tidy pile. They hide in card statements, email receipts, fuel slips, software subscriptions and the mileage nobody wrote down. Leave them until tax time and you will miss deductions. An expense tracking app fixes that by capturing each cost as it happens, with the receipt attached and the category already chosen.</p>
+
+<p>Several strong expense trackers are genuinely free in 2027 — not short trials. The catch is that each free plan caps something different: users, receipt scans, automatic trips or accounting features. Here are the ten best, with each limit stated up front. Free plans change often, so check the vendor's pricing page first.</p>
+
+<h2>The 10 Apps at a Glance</h2>
+
+<table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:15px">
+<tr><th style="border:1px solid #d1d5db;padding:10px 12px;background:#065f46;color:#ffffff;text-align:left">App</th><th style="border:1px solid #d1d5db;padding:10px 12px;background:#065f46;color:#ffffff;text-align:left">Best for</th><th style="border:1px solid #d1d5db;padding:10px 12px;background:#065f46;color:#ffffff;text-align:left">Free plan</th><th style="border:1px solid #d1d5db;padding:10px 12px;background:#065f46;color:#ffffff;text-align:left">Standout feature</th></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Zoho Expense</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Small teams that need reports</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Up to 3 users, 20 receipt scans per user a month</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Receipt capture, GPS mileage and accounting integrations</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Expensify</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Solo owners who scan every receipt</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free Submit workspace for individuals</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">SmartScan reads merchant, date and amount</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Wave</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Expenses inside free bookkeeping</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Unlimited invoices, bills and bookkeeping records</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Expenses sit in the same ledger as income</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Everlance</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Drivers who also track expenses</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">30 automatic trips a month, unlimited manual trips</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Mileage, receipts and exports in one app</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Hurdlr</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Freelancers watching their tax bill</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Unlimited semi-automatic mileage, manual expenses</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Real-time tax estimates as you earn</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">MileIQ</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">The simplest automatic mileage log</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">40 automatically detected drives a month</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Swipe each drive as business or personal</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Foreceipt</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">A small receipt archive for tax time</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Up to 100 receipts in total, kept 12 months</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Simple receipt storage with team members</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Navan</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Teams that travel for work</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Expenses free for first 5 monthly submitters</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free travel booking with expenses built in</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Ramp</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Card-led spend control</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">$0 per user, built around Ramp cards</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Receipt matching and accounting sync</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">GnuCash</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Offline, fully free accounting</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free open-source desktop software</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Double-entry books with no subscription</td></tr>
+</table>
+
+<h2>1. Zoho Expense</h2>
+
+<p>Zoho Expense is the strongest free plan for a small team. It covers up to three users at no cost, with receipt capture that reads the details from a photo, expense reports, GPS mileage tracking, multiple currencies and integrations with accounting tools. The main cap is receipt scanning: the free plan includes 20 automatic scans per user each month, after which you enter details by hand. For two or three people submitting expenses, that is a workable allowance.</p>
+
+<h2>2. Expensify</h2>
+
+<p>Expensify built its name on SmartScan, which reads the merchant, date, amount and currency from a receipt photo and builds the expense entry for you. The free Submit workspace is aimed at individuals: scan receipts, track mileage and create expense reports without paying. Team approvals, reimbursements and accounting sync live in the paid plans, so Expensify free suits an owner-operator or a single contractor better than a whole company.</p>
+
+<h2>3. Wave</h2>
+
+<p>Wave takes a different approach: instead of a separate expense app, your spending lives inside free accounting software. The Starter plan covers unlimited invoices, estimates, bills and bookkeeping records, so every expense sits in the same ledger as your income and the profit figure is always current. The honest catch is receipt scanning, which is a paid add-on or part of the Pro plan rather than included free. If you mainly need clean books and can enter or import expenses yourself, Wave gives away more real accounting than anything else here.</p>
+
+<h2>4. Everlance</h2>
+
+<p>Everlance is built for people whose biggest deduction is driving. The free Basic plan automatically detects 30 trips a month, allows unlimited trips you start and stop yourself, and includes expense tracking with receipt uploads plus spreadsheet exports for tax time. That suits couriers, tradespeople and agents. Drive more than 30 automatic trips a month and you will either tap to start the extra journeys or upgrade — but for a light driver, the free plan covers the whole job.</p>
+
+<h2>5. Hurdlr</h2>
+
+<p>Hurdlr combines mileage, income and expenses with a running estimate of the tax you owe, which makes it a favourite with freelancers and gig workers. The free plan includes unlimited semi-automatic mileage tracking — you start and stop each trip while GPS records the details — plus manual income and expense tracking and report exports. Fully automatic tracking and bank feeds sit in the paid Premium plan. If your fear is a surprise tax bill rather than a missing receipt, Hurdlr's live estimate is the feature that earns its place.</p>
+
+<h2>6. MileIQ</h2>
+
+<p>MileIQ does one job extremely simply: it detects your drives automatically and lets you swipe each one as business or personal, building a mileage log with almost no effort. The free plan covers 40 drives a month, which suits someone who drives to clients a few times a week. It is not a full expense tracker — there is no receipt workflow to speak of — so pair it with one of the other apps here if you also need spending records. For pure mileage with zero discipline required, nothing is easier.</p>
+
+<h2>7. Foreceipt</h2>
+
+<p>Foreceipt is a focused receipt keeper rather than a full expense system. Its free plan stores up to 100 receipts in total, kept for 12 months, with room for a small team. That is enough for a sole trader who wants proof of purchase organised by category when tax time arrives, without learning accounting software. The limits are real — a busy business will pass 100 receipts quickly — so treat Foreceipt as a tidy digital shoebox for a small operation, and check the retention period against how long your records must be kept.</p>
+
+<h2>8. Navan</h2>
+
+<p>Navan starts from business travel and adds expenses on top. Travel booking is free for companies with up to 300 employees, and the expense side is free for the first five people who submit expenses each month, then charged per additional submitter. Receipt scanning, reimbursements and connections to existing corporate cards are included. For a small firm where a handful of people travel to clients, that structure can cost nothing at all. If nobody travels, Navan is more platform than you need — Zoho Expense will feel simpler.</p>
+
+<h2>9. Ramp</h2>
+
+<p>Ramp flips the model: the software is free because spending runs through Ramp's own corporate cards. The free plan includes unlimited physical and virtual cards, receipt collection and matching, reimbursements, and sync with major accounting tools, with no per-user fee. The trade-off is eligibility — Ramp is built for incorporated businesses that meet its requirements, including a minimum cash balance in a linked bank account, and it is not aimed at sole traders. If your business qualifies and you are happy to move card spend, the value is hard to beat.</p>
+
+<h2>10. GnuCash</h2>
+
+<p>GnuCash is the old-school option: free, open-source accounting software that runs on your own computer. It uses proper double-entry bookkeeping, tracks expenses by category, handles invoicing and produces the reports an accountant expects — with no subscription and no data leaving your machine. There is no receipt-scanning app or automatic bank feed, so entry is manual, and the interface rewards patience. For complete records, privacy and zero cost, GnuCash earns its place.</p>
+
+<h2>Common Mistakes to Avoid</h2>
+
+<p><strong>Choosing by features instead of the cap.</strong> Every free plan here limits something different — three users, 20 scans, 30 automatic trips, 100 receipts. Estimate your real monthly volume first, then pick the plan whose cap you will hit last.</p>
+
+<p><strong>Scanning without categorising.</strong> A photo of a receipt is only half a record. Add the category and a short note while you still remember what the purchase was for.</p>
+
+<p><strong>Mixing personal and business spending.</strong> Keep business costs on a separate card or account where you can. Your expense app stays clean, and tax time becomes a review instead of an investigation.</p>
+
+<p><strong>Forgetting retention.</strong> Check how long each free plan keeps your receipts, and export a backup regularly. Records you cannot produce are deductions you cannot defend.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What is the best free expense tracking app for a small business?</h3>
+<p>Zoho Expense, for most small teams: up to three users free, with receipt scanning, mileage and expense reports. Solo owners who scan constantly may prefer Expensify, and drivers should look at Everlance or Hurdlr.</p>
+
+<h3>Is there a free expense tracker with receipt scanning?</h3>
+<p>Yes. Zoho Expense includes 20 automatic receipt scans per user a month on its free plan, and Expensify's free workspace scans receipts for individuals. Wave's receipt scanning is a paid add-on.</p>
+
+<h3>Which free app is best for tracking business mileage?</h3>
+<p>MileIQ is the simplest, with 40 automatically detected drives a month free. Everlance covers 30 automatic trips and adds expense tracking, while Hurdlr offers unlimited semi-automatic tracking with tax estimates.</p>
+
+<h3>When should a small business start paying for expense software?</h3>
+<p>Usually when you pass the free plan's user, scan or trip cap, or when you need approvals, reimbursements and accounting sync for a growing team. Most first paid tiers are only a few dollars per user a month.</p>
+
+<h2>Key Takeaway</h2>
+
+<p>Start with the limit you will hit last. Zoho Expense gives a small team the most for free, Expensify turns receipts into records fastest, Wave puts expenses inside free bookkeeping, and Everlance, Hurdlr and MileIQ cover drivers from three different angles. Pick one today, capture expenses as they happen, and tax time becomes a short review instead of a weekend of archaeology.</p>`},
+{slug:"top-10-free-online-form-builders-for-small-business-2027",title:"Top 10 Free Online Form Builders for Small Business in 2027",cat:"Productivity",date:"14 December 2026",kw:"Top 10 Free Online Form Builders for Small Business in 2027",
+seo:"Top 10 Free Online Form Builders for Small Business in 2027 | ToolNovo Blog",
+meta:"The 10 best free online form builders in 2027 for small business: Tally, Google Forms, Fillout, Jotform, Zoho Forms and more — compared, with free plan limits and the right pick for your team.",
+excerpt:"Ten free online form builders for small business in 2027 — Tally, Google Forms, Fillout, Jotform and more, compared in one table, with each free plan limit stated up front.",
+tools:[],related:["top-10-free-help-desk-software-for-small-business-2027", "top-10-free-hr-software-for-small-business-2027"],fin:true,
+body:`<p>Every small business runs on forms, whether it calls them that or not: contact enquiries, quote requests, job applications, event registrations, order details and customer feedback. When those arrive as loose emails and messages, details get missed and follow-ups slip. An online form builder turns each of those jobs into a tidy, repeatable process, with every answer landing in one place you can search, export and act on.</p>
+
+<p>The good news for 2027 is that several strong form builders are genuinely free for small businesses — not trials that expire in two weeks. The catch is that free plans differ enormously: some allow unlimited responses, while others stop at ten a month. Here are the ten best free online form builders for small business in 2027, with each free plan's real limit stated up front. Free plans change often, so check the vendor's pricing page before you build anything important on one.</p>
+
+<h2>The 10 Tools at a Glance</h2>
+
+<table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:15px">
+<tr><th style="border:1px solid #d1d5db;padding:10px 12px;background:#065f46;color:#ffffff;text-align:left">Tool</th><th style="border:1px solid #d1d5db;padding:10px 12px;background:#065f46;color:#ffffff;text-align:left">Best for</th><th style="border:1px solid #d1d5db;padding:10px 12px;background:#065f46;color:#ffffff;text-align:left">Free plan</th><th style="border:1px solid #d1d5db;padding:10px 12px;background:#065f46;color:#ffffff;text-align:left">Standout feature</th></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Tally</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">The most generous free plan overall</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Unlimited forms and responses (fair use)</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Logic, payments and file uploads included free</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Google Forms</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Simple forms inside Google Workspace</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Unlimited forms and responses</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Answers flow straight into Google Sheets</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Fillout</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Powerful forms linked to your databases</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">1,000 responses a month, unlimited forms</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Logic, payments and scheduling in one builder</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Jotform</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Templates for almost any form type</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">5 forms, 100 submissions a month</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Huge template library and widget catalogue</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Zoho Forms</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Businesses already using Zoho apps</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">3 forms, 500 submissions a month</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Approvals and mobile data collection</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Microsoft Forms</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Teams living in Microsoft 365</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Up to 400 forms, 200 responses per form on personal accounts</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Branching questions with Excel export</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Cognito Forms</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Order forms with calculations</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">100 entries a month, 1 user</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Repeating sections and price calculations</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Paperform</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Forms that look like designed pages</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">30 submissions a month</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Document-style editor with payments</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Typeform</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">One-question-at-a-time conversational forms</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">10 responses a month</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Polished, high-completion survey experience</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Wufoo</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Classic, no-fuss form building</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">100 entries a month</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Simple builder with payment fields</td></tr>
+</table>
+
+<h2>1. Tally</h2>
+
+<p>Tally is the free plan to beat. It allows unlimited forms and unlimited responses under a fair-use policy, and includes features most rivals reserve for paid tiers: conditional logic, calculations, file uploads up to 10 MB per file, and Stripe payments. The editor works like a document — you type, press a key to add a question block, and the form builds itself as you write. The main trade-off is Tally branding on the free plan. For a small business that wants lead forms, applications and feedback surveys without watching a response counter, Tally is the safest first choice.</p>
+
+<h2>2. Google Forms</h2>
+
+<p>Google Forms is the simplest option on this list and, for many businesses, more than enough. It is free with a Google account, allows unlimited forms and responses, and sends every answer into a Google Sheet you can sort, filter and share. The limits are design and payments: forms look like Google Forms, there is no built-in way to take money, and file-upload questions require respondents to sign in to Google. If your team already lives in Gmail and Sheets, start here before paying for anything.</p>
+
+<h2>3. Fillout</h2>
+
+<p>Fillout is the power user's free plan: unlimited forms and seats, 1,000 responses a month, conditional logic, multi-page forms, payments, calculations and file uploads. Its special strength is connecting forms to the tools you already use — a form can pull options from an Airtable base or Notion database, update records when someone submits, and even book meetings with built-in scheduling. The free plan carries a Fillout badge, and very high-volume forms will eventually need a paid tier, but 1,000 monthly responses covers most small businesses comfortably.</p>
+
+<h2>4. Jotform</h2>
+
+<p>Jotform's advantage is breadth. It offers one of the largest template libraries anywhere — contact forms, registration forms, order forms, consent forms and thousands more — plus widgets for signatures, appointments, maps and payment gateways. The free plan allows 5 forms and 100 submissions a month, with 100 MB of upload storage and a cap on payment submissions, so it suits a business running a few important forms rather than dozens. If you would rather start from a proven template than a blank page, Jotform saves real time.</p>
+
+<h2>5. Zoho Forms</h2>
+
+<p>Zoho Forms is a strong free option for businesses already using Zoho's CRM, Books or other apps, because submissions can flow straight into those systems. The free plan covers 3 forms and 500 submissions a month — a generous response allowance — with mobile apps for collecting data offline in the field, which suits inspections, site visits and event check-ins. The interface is more businesslike than beautiful, and three forms is a tight cap if every department wants its own, but the response limit and Zoho integration make it excellent value.</p>
+
+<h2>6. Microsoft Forms</h2>
+
+<p>Microsoft Forms is the natural pick for teams already paying for Microsoft 365, and it also works with a free personal Microsoft account. You can create up to 400 forms, with branching questions, automatic summaries and one-click export to Excel. Personal accounts are limited to 200 responses per form, and file uploads are reserved for work or school accounts, so check which account type you are building under. For internal surveys, training feedback and simple registrations inside a Microsoft-based business, it does the job with zero extra cost or logins.</p>
+
+<h2>7. Cognito Forms</h2>
+
+<p>Cognito Forms earns its place with calculations and repeating sections — the features order forms actually need. A customer can add line items, quantities and options, and the form works out totals, taxes and deposits as they go, then takes payment. The free plan allows 100 entries a month for a single user, with 100 MB of storage, which is enough to test a real order or booking form with real customers. If your form needs to behave like a small checkout rather than a questionnaire, Cognito is built for exactly that.</p>
+
+<h2>8. Paperform</h2>
+
+<p>Paperform treats a form as a designed page: text, images, video and questions sit together in a document-style editor, so a booking form or product order page can look like part of your website rather than an embedded widget. The free plan is small — around 30 submissions a month — so treat it as a way to test the experience or run one low-volume, high-value form, such as a consultation request. Businesses where presentation wins clients, from photographers to consultants, will feel the difference immediately.</p>
+
+<h2>9. Typeform</h2>
+
+<p>Typeform made the one-question-at-a-time form famous, and it still offers the most polished conversational experience: each question fills the screen, keyboard shortcuts speed things up, and completion rates are often higher than with long scrolling forms. The honest catch is the free plan — just 10 responses a month across all forms, with limited logic and no file uploads. If a short, beautiful survey is central to how you win clients and you expect to upgrade, it is worth testing; if you need volume for free, look at Tally or Fillout instead.</p>
+
+<h2>10. Wufoo</h2>
+
+<p>Wufoo is one of the original form builders, and it remains a calm, straightforward option: drag fields into place, set rules, add payment fields, and embed the form or share a link. The free plan allows around 100 entries a month, which covers a contact form and a registration form for a small operation. It lacks the modern integrations and design flair of newer rivals, but for a business that wants a form up today with no learning curve — and no surprises — Wufoo still does the basics well.</p>
+
+<h2>Common Mistakes to Avoid</h2>
+
+<p><strong>Ignoring the response cap.</strong> The difference between free plans is mostly this one number: unlimited on Tally and Google Forms, 1,000 a month on Fillout, 100 on Jotform and Wufoo, and just 10 on Typeform. Estimate your monthly submissions honestly before you embed a form everywhere.</p>
+
+<p><strong>Asking for too much.</strong> Every extra field costs completions.</p>
+
+<p><strong>Forgetting where answers go.</strong> A form is only useful if someone sees the submissions. Turn on email notifications, connect a spreadsheet or CRM where possible, and test the full journey yourself.</p>
+
+<p><strong>Collecting data you do not need.</strong> Only request personal details you genuinely require, say why you need them, and keep a simple privacy note beside the form.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What is the best free form builder for a small business?</h3>
+<p>Tally, for most businesses: unlimited forms and responses, with logic, payments and file uploads on the free plan. Google Forms is the simplest alternative if you already use Google Workspace.</p>
+
+<h3>Can I take payments with a free form builder?</h3>
+<p>Yes. Tally and Fillout include Stripe payments on their free plans, Jotform allows a limited number of payment submissions free, and Cognito Forms supports payment fields with calculations.</p>
+
+<h3>Which free form builder has no response limit?</h3>
+<p>Tally and Google Forms both allow unlimited responses for free, Tally under a fair-use policy. Fillout is next at 1,000 responses a month.</p>
+
+<h3>When should a small business start paying for a form builder?</h3>
+<p>Usually when you hit the response cap, need to remove the provider's branding, or want advanced features such as team permissions, custom domains or deeper integrations.</p>
+
+<h2>Key Takeaway</h2>
+
+<p>Start with the limit you will hit last. Tally gives the most away for free, Google Forms wins on simplicity, Fillout connects forms to your databases, and Jotform's templates save setup time — while Typeform's free plan is a design trial, not a working allowance. Pick one, publish your contact or quote form today, and every enquiry will arrive complete, organised and ready to answer.</p>`},
+{slug:"top-10-free-help-desk-software-for-small-business-2027",title:"Top 10 Free Help Desk Software for Small Business in 2027",cat:"Productivity",date:"13 December 2026",kw:"Top 10 Free Help Desk Software for Small Business in 2027",
+seo:"Top 10 Free Help Desk Software for Small Business in 2027 | ToolNovo Blog",
+meta:"The 10 best free help desk software tools in 2027 for small business: Zoho Desk, Freshdesk, HubSpot, Spiceworks, osTicket and more — compared, with free plan limits and the right pick for your team.",
+excerpt:"Ten free help desk software tools for small business in 2027 — Zoho Desk, Freshdesk, HubSpot, Spiceworks and more, compared in one table, with each free plan limit stated up front.",
+tools:[],related:["top-10-free-hr-software-for-small-business-2027", "top-10-free-live-chat-software-for-small-business-2027"],fin:true,
+body:`<p>When customer questions arrive in a shared inbox, things get missed. Two people reply to the same email, a complaint sits unread over the weekend, and nobody can say how many open problems the business actually has. Help desk software turns every email, chat and form submission into a tracked ticket with an owner, a status and a history, so nothing depends on memory.</p>
+
+<p>The good news for 2027 is that several strong help desks are genuinely free for small teams — not trials that expire in two weeks. Some are free hosted plans with an agent limit, and some are open-source systems you host yourself. Here are the ten best free help desk software options for small business in 2027, with each free plan's real limit stated up front. Free plans change often, so check the vendor's pricing page before you sign up.</p>
+
+<h2>The 10 Tools at a Glance</h2>
+
+<table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:15px">
+<tr><th style="border:1px solid #d1d5db;padding:10px 12px;background:#065f46;color:#ffffff;text-align:left">Tool</th><th style="border:1px solid #d1d5db;padding:10px 12px;background:#065f46;color:#ffffff;text-align:left">Best for</th><th style="border:1px solid #d1d5db;padding:10px 12px;background:#065f46;color:#ffffff;text-align:left">Free plan</th><th style="border:1px solid #d1d5db;padding:10px 12px;background:#065f46;color:#ffffff;text-align:left">Standout feature</th></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Zoho Desk</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">A proper ticket system for a tiny team</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free for up to 3 agents</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Tickets, knowledge base and reports in one place</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Freshdesk</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Email support that needs to scale later</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free plan for a small number of agents</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Clean inbox, canned replies and automation</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">HubSpot Service Hub</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Support tied to a free CRM</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free tools with a shared inbox</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Every ticket sits next to the customer record</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Jira Service Management</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">IT and internal support requests</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free for up to 3 agents</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Request portal linked to development work</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Spiceworks Cloud Help Desk</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">IT teams that want unlimited agents free</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free, unlimited tickets and agents</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">No agent cap, built for IT support</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">tawk.to</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Live chat first, tickets second</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free chat and ticketing, unlimited agents</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free live chat widget with ticket follow-up</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Crisp</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">A shared inbox for chat and email</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free plan for a small team</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Chat, email and social messages in one inbox</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">osTicket</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Teams happy to self-host open source</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free open-source edition, unlimited agents</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Simple, proven email-to-ticket system</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Zammad</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">A modern open-source help desk</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free open-source edition, unlimited agents</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Email, chat and social channels in one queue</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">FreeScout</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">A lightweight self-hosted shared inbox</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free open-source core, unlimited users</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Runs happily on cheap shared hosting</td></tr>
+</table>
+
+<h2>1. Zoho Desk</h2>
+
+<p>Zoho Desk is the best free all-round help desk for a tiny team. The free plan covers up to three agents and still includes the essentials: email tickets, a customer-facing knowledge base, basic reports and a mobile app. Tickets can be assigned, prioritised and tagged, so a three-person team always knows who owns what. If you later need automation rules, multiple departments or social channels, the paid plans start low. For most small businesses testing whether a ticket system helps, this is the safest first step.</p>
+
+<h2>2. Freshdesk</h2>
+
+<p>Freshdesk built its name on a clean, fast support inbox, and its free plan keeps that core experience: email ticketing, canned responses, ticket fields and a basic knowledge base. The free agent limit is small, so it suits a founder plus one support hire rather than a whole team. Where Freshdesk earns its place is the upgrade path — automation, chat, phone and advanced reporting are all there when ticket volume grows, and the interface stays familiar as you add them.</p>
+
+<h2>3. HubSpot Service Hub</h2>
+
+<p>HubSpot's free tools include a shared inbox and basic ticketing that sit directly on top of its free CRM. That connection is the whole point: when a customer writes in, the agent sees their contact record, past conversations and deal history beside the ticket, with no copying between systems. The free ticketing is simpler than a dedicated help desk — fewer automation and reporting options — but if you already use HubSpot for marketing or sales, support in the same place beats a more powerful tool somewhere else.</p>
+
+<h2>4. Jira Service Management</h2>
+
+<p>Jira Service Management is built for IT and internal support rather than customer service. The free plan covers up to three agents and includes a request portal where staff can log issues, plus queues, priorities and basic reporting. Its strength is the link to Jira Software: a support request that turns out to be a bug can become a development task without leaving the system. For a small software team or an office with one IT person, that connection saves real time every week.</p>
+
+<h2>5. Spiceworks Cloud Help Desk</h2>
+
+<p>Spiceworks is unusual on this list: its cloud help desk is free with unlimited agents and unlimited tickets. It is aimed at IT support — think password resets, printer problems and new-starter setup — with ticket queues, custom attributes and a user portal. The trade-off is that it is advertising-supported and less polished than the commercial tools, and it is not designed for customer-facing ecommerce support. For internal IT on a zero budget, though, nothing else free matches the lack of limits.</p>
+
+<h2>6. tawk.to</h2>
+
+<p>tawk.to is best known for its free live chat widget, but it also includes ticketing, a knowledge base and unlimited agents at no cost. A visitor who chats while you are offline can leave a message that becomes a ticket, and email follow-ups stay in the same system. The ticket tools are simpler than Zoho Desk or Freshdesk — this is chat first, help desk second — but for a small shop or service business whose customers prefer chat, it covers both jobs for free.</p>
+
+<h2>7. Crisp</h2>
+
+<p>Crisp puts live chat, email and social messages into one shared inbox, with a free plan for a small team. Conversations can be assigned, tagged and answered with saved replies, and a basic customer profile builds up beside each thread. It feels more like a modern messaging app than a traditional ticket system, which many small teams prefer. If your customers reach you through several channels and you want one place to answer them all, Crisp is worth testing before paying for anything.</p>
+
+<h2>8. osTicket</h2>
+
+<p>osTicket is the long-running open-source help desk: free to download, unlimited agents, and focused on turning email into organised tickets. Customers get ticket numbers and can check status through a portal, while agents get queues, departments, canned responses and service-level targets. You host it yourself, so budget for a small server and keep it updated. In return there are no per-agent fees ever, which makes it a favourite for schools, charities and businesses with many occasional agents.</p>
+
+<h2>9. Zammad</h2>
+
+<p>Zammad is a modern open-source help desk with a clean interface that handles email, live chat and social channels in one queue. The self-hosted edition is free with unlimited agents, and includes triggers, macros, a knowledge base and reporting. It needs a little more server power and setup care than osTicket, but the day-to-day experience is closer to commercial tools like Zendesk. Teams with some technical skill who want a proper help desk without per-agent pricing should look here first.</p>
+
+<h2>10. FreeScout</h2>
+
+<p>FreeScout is a lightweight open-source shared inbox that runs on ordinary PHP shared hosting — the kind many small businesses already pay for. The free core gives unlimited users, mailboxes, assignments, notes and saved replies, with optional paid modules for extras like a knowledge base or live chat. It is deliberately simple: no heavy automation, no steep learning curve. If your real problem is three people sharing one support email address and stepping on each other's replies, FreeScout fixes exactly that.</p>
+
+<h2>Common Mistakes to Avoid</h2>
+
+<p><strong>Choosing on features instead of the free limit.</strong> Every free plan stops somewhere: an agent cap, one inbox, or missing automation. Work out which limit you will hit first, and what the next step costs, before you move your support email in.</p>
+
+<p><strong>Ignoring hosting costs.</strong> Open-source tools are free to download, not free to run. A small server, backups and a few hours of maintenance each month are part of the real price.</p>
+
+<p><strong>Skipping the knowledge base.</strong> A short help centre with answers to your ten most common questions prevents tickets entirely. Even the free plans above mostly include one — use it from day one.</p>
+
+<p><strong>No test run.</strong> Send test emails, assign them, reply, close them, and check what the customer sees. Ten minutes of testing prevents confused customers later.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Is free help desk software enough for a small business?</h3>
+<p>For a team of one to five people answering email and chat, yes. Free plans cover ticketing, assignment and saved replies; you pay later for automation, phone support and deeper reporting.</p>
+
+<h3>What is the best free help desk for three agents?</h3>
+<p>Zoho Desk fits a customer-support team of three with tickets and a knowledge base. Jira Service Management suits internal IT requests better.</p>
+
+<h3>Can I get unlimited agents for free?</h3>
+<p>Yes. Spiceworks and tawk.to offer unlimited agents on hosted free plans, and osTicket, Zammad and FreeScout are unlimited if you self-host.</p>
+
+<h3>When should a small business start paying for a help desk?</h3>
+<p>Usually when you pass the free agent limit, need automation or service-level reporting, or spend more time working around limits than the paid plan would cost.</p>
+
+<h2>Key Takeaway</h2>
+
+<p>Start with the limit you will hit last. Zoho Desk is the best free all-round help desk for a tiny customer-support team, tawk.to and Crisp win when chat comes first, Spiceworks removes the agent cap for internal IT, and osTicket, Zammad or FreeScout give unlimited agents if you can self-host. Set one up with test tickets today, and every customer question will finally have an owner, a status and an answer.</p>`},
+{slug:"top-10-free-hr-software-for-small-business-2027",title:"Top 10 Free HR Software for Small Business in 2027",cat:"Productivity",date:"12 December 2026",kw:"Top 10 Free HR Software for Small Business in 2027",
+seo:"Top 10 Free HR Software for Small Business in 2027 | ToolNovo Blog",
+meta:"The 10 best free HR software tools in 2027 for small business: Zoho People, Connecteam, Homebase, Odoo HR, OrangeHRM and more — compared, with free plan limits and the right pick for your team.",
+excerpt:"Ten free HR software tools for small business in 2027 — Zoho People, Connecteam, Homebase, OrangeHRM and more, compared in one table, with each free plan limit stated up front.",
+tools:[],related:["top-10-free-live-chat-software-for-small-business-2027", "top-10-free-inventory-management-software-for-small-business-2027"],fin:true,
+body:`<p>When a business grows past a handful of people, spreadsheets stop working for HR. Employee records sit in one file, holiday requests arrive by message, and nobody is sure who approved what. HR software puts records, leave, documents and onboarding in one place, so nothing depends on one person's memory.</p>
+
+<p>The good news for 2027 is that several strong tools are genuinely free for small teams — not trials that expire in two weeks. Some are free hosted plans with a user limit, and some are open-source systems you host yourself. Here are the ten best free HR software options for small business in 2027, with each free plan's real limit stated up front. Free plans change often, so check the vendor's pricing page before you sign up.</p>
+
+<h2>The 10 Tools at a Glance</h2>
+
+<table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:15px">
+<tr><th style="border:1px solid #d1d5db;padding:10px 12px;background:#065f46;color:#ffffff;text-align:left">Tool</th><th style="border:1px solid #d1d5db;padding:10px 12px;background:#065f46;color:#ffffff;text-align:left">Best for</th><th style="border:1px solid #d1d5db;padding:10px 12px;background:#065f46;color:#ffffff;text-align:left">Free plan</th><th style="border:1px solid #d1d5db;padding:10px 12px;background:#065f46;color:#ffffff;text-align:left">Standout feature</th></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Zoho People</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">A proper HR system for a tiny desk-based team</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free for up to 5 users</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Records, leave and documents in one place</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Connecteam</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Deskless and field teams</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free for up to 10 users, all hubs</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Scheduling, chat and HR in one app</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Homebase</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Hourly staff in one location</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free for 1 location, up to 10 employees</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Shift scheduling with a time clock</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Odoo HR</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Businesses that may add accounting or CRM later</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">One app free, unlimited users</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Part of a much larger business suite</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">OrangeHRM</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Teams happy to self-host open source</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free open-source edition, unlimited users</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Leave, recruitment and performance modules</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Bitrix24</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">HR alongside CRM and projects</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free plan for small teams</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Employee directory, absence chart and chat</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Horilla</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Open-source HR with a modern interface</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free open source, self-hosted</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Attendance, leave, payroll and recruitment</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">IceHrm</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">A simple self-hosted employee database</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free open-source edition</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Leave, attendance and document storage</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">TimeTrex</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Time, attendance and scheduling together</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free community edition, self-hosted</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Time clock rules built for hourly work</td></tr>
+<tr><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left;font-weight:600">Jibble</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free time and attendance for any team size</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Free plan with unlimited users</td><td style="border:1px solid #d1d5db;padding:10px 12px;text-align:left">Face-recognition and GPS clock-in options</td></tr>
+</table>
+
+<h2>1. Zoho People</h2>
+
+<p>Zoho People is the closest thing to a complete HR system at no cost. The free plan covers up to five users and includes the employee database, leave and time-off tracking, and document management — the three things a small team usually needs first. When you outgrow it, paid plans start very low per user, so the step up is painless. The main limits are the small user cap and that advanced features such as performance reviews sit on paid tiers. Pick Zoho People if your team works at desks and you want proper HR records from day one.</p>
+
+<h2>2. Connecteam</h2>
+
+<p>Connecteam is built for deskless workers — retail, cleaning, construction, delivery and field service teams who live on their phones. Its free Small Business Plan covers up to ten users and, unusually, includes every hub: operations, communications and HR. That means scheduling, time clock, team chat, forms and employee records are all free at that size. Paid plans are priced per hub, so check what you will actually need before growing past ten people. For a small frontline team, this is the most generous free plan on this list.</p>
+
+<h2>3. Homebase</h2>
+
+<p>Homebase suits businesses with hourly staff in one place: cafes, salons, clinics and local shops. The free Basic plan covers one location and up to ten employees, with shift scheduling, a time clock, team messaging and hiring tools included. Employees can swap shifts and see their hours from the app, which removes a lot of weekly back-and-forth. The free plan is tied to a single location, so a second site means paying. If your HR problem is really a scheduling problem, start here.</p>
+
+<h2>4. Odoo HR</h2>
+
+<p>Odoo is a large open-source business suite, and its pricing has a useful quirk: one app is free with unlimited users. Choose the Employees app and you get employee records, departments, contracts and an org chart at no cost. Time off, recruitment, appraisals and payroll are separate apps, and adding a second app moves you onto a paid plan. That makes Odoo a good starting point if you may later want accounting, CRM or inventory in the same system, and a poor fit if you need several HR modules free today.</p>
+
+<h2>5. OrangeHRM</h2>
+
+<p>OrangeHRM is one of the longest-running open-source HR systems. The free Starter edition is self-hosted, so there is no per-user fee and no user cap — you pay only for your server and your time. It covers employee records, leave management, recruitment, performance reviews and a mobile app. The trade-off is maintenance: updates, backups and security are your job, and some advanced features are reserved for paid editions. Choose it if someone on your team is comfortable running a small web server.</p>
+
+<h2>6. Bitrix24</h2>
+
+<p>Bitrix24 is a collaboration suite that bundles CRM, projects, chat and HR tools together. The free plan includes an employee directory, an absence chart, work reports and team communication, which is enough HR structure for a very small team that mainly needs to know who is away and who does what. Storage and advanced HR features are limited on free, and the interface can feel busy because it does so much. It makes most sense if you also want the CRM and task tools, rather than HR alone.</p>
+
+<h2>7. Horilla</h2>
+
+<p>Horilla is a newer open-source HR system with a clean, modern interface. Self-hosted, it covers employee management, attendance, leave, recruitment, onboarding, payroll and performance without licence fees. Because it is open source, you can adapt it to your own processes instead of bending your processes to the software. As with every self-hosted option, budget time for installation, updates and backups, and test it with dummy data before loading real employee records.</p>
+
+<h2>8. IceHrm</h2>
+
+<p>IceHrm is a straightforward open-source option for teams that want the basics done well: an employee database, leave management, attendance tracking, document storage and simple reports. The free edition is self-hosted, while paid editions add payroll and other modules. It will not win design awards, but it is light, predictable and easy to understand, which matters when the person running HR also does three other jobs. Pick it for a simple, private system you control completely.</p>
+
+<h2>9. TimeTrex</h2>
+
+<p>TimeTrex focuses on the time side of HR: time and attendance, scheduling and absence management, with payroll available in paid editions. The free community edition is self-hosted and handles clock-in rules, overtime policies and shift patterns that simpler tools struggle with. It suits businesses where pay depends on hours worked and mistakes are expensive. The interface is functional rather than friendly, so allow some setup time to configure your pay periods and policies correctly.</p>
+
+<h2>10. Jibble</h2>
+
+<p>Jibble is a time and attendance tool with a free plan that allows unlimited users, which is rare. Staff can clock in from a phone, tablet or computer, with optional GPS location and face-recognition checks to prevent buddy punching. Managers get timesheets, leave tracking and basic reports. It is not a full HR system — there is no deep employee record or recruitment module — but if your main need is accurate hours for payroll, it solves that problem for free at any team size.</p>
+
+<h2>Common Mistakes to Avoid</h2>
+
+<p><strong>Choosing on features instead of the free limit.</strong> Every free plan stops somewhere: a user cap, one location, or one app. Work out which limit you will hit first, and what the next step costs, before you load your data in.</p>
+
+<p><strong>Ignoring hosting costs.</strong> Open-source tools are free to download, not free to run. A small server, backups and a few hours of maintenance each month are part of the real price.</p>
+
+<p><strong>Storing sensitive data carelessly.</strong> HR systems hold addresses, bank details and identity documents. Use strong passwords, turn on two-factor authentication where available, and limit who can see what.</p>
+
+<p><strong>Skipping the test run.</strong> Add two or three fake employees first, run a leave request through approval, and check the reports. Ten minutes of testing prevents a messy migration later.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Is free HR software safe for employee data?</h3>
+<p>It can be, if you choose a reputable vendor or host open source carefully. Check for encryption, access controls and backups, and never share one login between managers.</p>
+
+<h3>What is the best free HR software for five employees?</h3>
+<p>Zoho People fits a desk-based team of five with records and leave tracking. Connecteam or Homebase suit hourly and frontline teams better.</p>
+
+<h3>When should a small business start paying for HR software?</h3>
+<p>Usually when you pass the free user limit, need payroll built in, or spend more time working around limits than the paid plan would cost.</p>
+
+<h3>Can free HR software run payroll?</h3>
+<p>Some open-source tools include payroll modules, but tax rules vary by place and change often. Many small businesses keep payroll with a dedicated provider or accountant.</p>
+
+<h2>Key Takeaway</h2>
+
+<p>Start with the limit you will hit last. Zoho People is the best free all-round HR system for a tiny desk-based team, Connecteam and Homebase win for hourly and frontline staff, and OrangeHRM or Horilla give unlimited users if you can self-host. Set one up with test data today, and your employee records, leave requests and documents will finally live in one place.</p>`},
 {slug:"top-10-free-live-chat-software-for-small-business-2027",title:"Top 10 Free Live Chat Software for Small Business in 2027",cat:"Productivity",date:"11 December 2026",kw:"Top 10 Free Live Chat Software for Small Business in 2027",
 seo:"Top 10 Free Live Chat Software for Small Business in 2027 | ToolNovo Blog",
 meta:"The 10 best free live chat software tools in 2027 for small business: Tawk.to, HubSpot Live Chat, Crisp, Tidio, Zoho SalesIQ and more — compared, with free plan limits and the right pick for your team size.",
